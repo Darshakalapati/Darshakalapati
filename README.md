@@ -26,20 +26,22 @@ I build data pipelines and AI-powered products that real people use. Open to Dat
 
 **🏥 [The Pharma Generic House](https://github.com/Darshakalapati/The-Pharma-Generic-House)** · *in production*
 
-Website and self-serve admin panel for a pharmacy in Vijayawada, India. Customers book doctor appointments and lab tests, browse a 4,000-item A–Z medicine directory and send enquiries straight to WhatsApp. Staff run everything without touching code.
+Website and self-serve admin panel for a pharmacy in Vijayawada, India. Customers search a 4,000-item medicine directory, book doctor appointments and lab tests, send prescriptions on WhatsApp and carry a loyalty card on their phone, in English or Telugu. Staff run everything without touching code.
 
 `Next.js` `TypeScript` `Supabase` `PostgreSQL` `Tailwind` `Vercel`
 
 → [pharmagenerichouse.com](https://www.pharmagenerichouse.com)
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/Darshakalapati/booklet-view"><img src="assets/booklet.jpg" alt="Booklet View page turning on a laptop"></a>
+<a href="https://github.com/Darshakalapati/booklet-view"><img src="assets/booklet.jpg" alt="A page turning in a Booklet View account book"></a>
 
 **📖 [Booklet View](https://github.com/Darshakalapati/booklet-view)**
 
-Keep tables (ledgers, price lists, checklists) and read them as a book you can flip through. Wide tables continue across pages with the key column repeated, and pages curl under your finger on phones. Tables can be uploaded from Excel or CSV.
+Account books for small shopkeepers who still write by hand. They pick one of twelve books from a shelf and it opens as a 3D book with turning pages. It works without internet, tracks each customer's credit and adds up the day's total.
 
 `Django` `React` `PostgreSQL` `Docker` `Render`
+
+→ [booklet-view.onrender.com](https://booklet-view.onrender.com)
 </td>
 </tr>
 <tr>
