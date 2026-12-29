@@ -22,7 +22,7 @@ I build data pipelines and AI-powered products that real people use. Open to Dat
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/Darshakalapati/The-Pharma-Generic-House"><img src="assets/pharmacy.jpg" alt="The Pharma Generic House website"></a>
+<a href="https://github.com/Darshakalapati/The-Pharma-Generic-House"><img src="assets/pharmacy-fresh-clinic.jpg" alt="The Pharma Generic House website"></a>
 
 **🏥 [The Pharma Generic House](https://github.com/Darshakalapati/The-Pharma-Generic-House)** · *in production*
 
@@ -33,7 +33,7 @@ Website and self-serve admin panel for a pharmacy in Vijayawada, India. Customer
 → [pharmagenerichouse.com](https://www.pharmagenerichouse.com)
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/Darshakalapati/booklet-view"><img src="assets/booklet.jpg" alt="A page turning in a Booklet View account book"></a>
+<a href="https://github.com/Darshakalapati/booklet-view"><img src="assets/booklet-account-book.jpg" alt="A page turning in a Booklet View account book"></a>
 
 **📖 [Booklet View](https://github.com/Darshakalapati/booklet-view)**
 
