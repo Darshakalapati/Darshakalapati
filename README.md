@@ -1,82 +1,78 @@
-![Darshak Alapati — Data Scientist & AI Product Engineer](assets/banner.svg)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
+  <img src="assets/header-light.svg" width="100%" alt="Darshak Alapati. Data scientist who cleans up messy data, finds the answer, and ships the product. The chart shows average pay of US graduates by age, with and without community college, from 449,000 survey responses.">
+</picture>
 
-### Hi, I'm Darshak 👋
+I have a master's in data science from Wichita State University and more than two years of enterprise data migration at Accenture. I'm open to **data science, data engineering and analytics roles**.
 
-I build data pipelines and AI-powered products that real people use. Open to Data Science, Data Engineering and AI roles.
+**[Portfolio](https://darshakalapati.com)** &nbsp;&nbsp; **[Resume](https://darshakalapati.com/Darshak_Alapati_Resume.pdf)** &nbsp;&nbsp; **[LinkedIn](https://linkedin.com/in/alapatidarshak)**
 
-[Portfolio](https://darshakalapati.com) · [LinkedIn](https://linkedin.com/in/alapatidarshak) · [Resume](https://darshakalapati.com/Darshak_Alapati_Resume.pdf)
-
----
-
-### What I do
-
-- **Data engineering.** 3+ years at Accenture moving enterprise data for the Bath & Body Works migration: Control-M batch pipelines, Shell/Linux migration scripts and SQL source-to-target validation.
-- **Analytics & ML.** Cleaning messy real-world data, statistical testing and turning results into decisions (M.S. Data Science).
-- **Full-stack products.** I take ideas from schema to a live deployment: Next.js, Django, React, Supabase, PostgreSQL, Docker.
-- **Applied AI.** LLM-powered tools and automation that take real work off people's plates.
-
----
-
-### Featured work
+## Data science
 
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/Darshakalapati/The-Pharma-Generic-House"><img src="assets/pharmacy-fresh-clinic.jpg" alt="The Pharma Generic House website"></a>
+<a href="https://dataapps-team.netlify.app"><img src="assets/dataapps-model.jpg" alt="A random forest result in DataApps: scores, actual against predicted values, and errors"></a>
 
-**🏥 [The Pharma Generic House](https://github.com/Darshakalapati/The-Pharma-Generic-House)** · *in production*
+### DataApps
 
-Website and self-serve admin panel for a pharmacy in Vijayawada, India. Customers search a 4,000-item medicine directory, book doctor appointments and lab tests, send prescriptions on WhatsApp and carry a loyalty card on their phone, in English or Telugu. Staff run everything without touching code.
+Upload a messy CSV or Excel file and get a health score. Fix it with a preview of every change, then run regression, classification and clustering models and turn the results into a dashboard. A team project.
 
-`Next.js` `TypeScript` `Supabase` `PostgreSQL` `Tailwind` `Vercel`
+`Python` `scikit-learn` `pandas` `FastAPI` `React` `PostgreSQL`
 
-→ [pharmagenerichouse.com](https://www.pharmagenerichouse.com)
+**[Open the live app](https://dataapps-team.netlify.app)**
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/Darshakalapati/booklet-view"><img src="assets/booklet-account-book.jpg" alt="A page turning in a Booklet View account book"></a>
+<a href="https://darshakalapati.com/#projects"><img src="assets/pay-gap.png" alt="Average pay by survey year. Graduates who attended community college earned less in all five surveys, 71 to 80 thousand dollars against 81 to 92 thousand"></a>
 
-**📖 [Booklet View](https://github.com/Darshakalapati/booklet-view)**
+### Community college and pay
 
-Account books for small shopkeepers who still write by hand. They pick one of twelve books from a shelf and it opens as a 3D book with turning pages. It works without internet, tracks each customer's credit and adds up the day's total.
+Does the route to a degree change what you earn? In a Kansas Board of Regents project, our team of four combined five national surveys of college graduates: 449,000 responses and 593 columns. Those who had attended community college earned about 11% less.
 
-`Django` `React` `PostgreSQL` `Docker` `Render`
-
-→ [booklet-view.onrender.com](https://booklet-view.onrender.com)
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-**📊 JEE & NEET Question Bank** · *private*
-
-Every JEE and NEET previous-year paper, shift by shift, collected into one clean, verified dataset with official answer keys. Cross-year analysis on top of it finds repeat patterns and topic weightage, so students know what to study first.
-
-`Python` `Data engineering` `Analytics` · 270+ commits
-</td>
-<td width="50%" valign="top">
-
-**🎬 Code-generated science films** · *private*
-
-A pipeline that turns a script into a finished short film for JEE/NEET students, with every frame of the moving apparatus (a generator, an engine, a cell) drawn in code and synced to narration.
-
-`Python` `JavaScript` `Automation` · 130+ commits
+`Python` `pandas` `statsmodels` `Hypothesis testing` `Regression`
 </td>
 </tr>
 </table>
 
-**🧹 DataApps** · *in progress, team project* — a web platform for profiling, cleaning and mining uploaded datasets. `Spring Boot` `Python` `React`
+## Live products
 
-The private projects are part of my work as co-founder of [MonkLearning](https://monklearning.com), an AI-teacher app for JEE/NEET students in India.
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/Darshakalapati/The-Pharma-Generic-House"><img src="assets/pharmacy-home.jpg" alt="Home page of The Pharma Generic House"></a>
 
-More, including the Kansas Board of Regents employment-outcomes study and an NYC Airbnb data-storytelling case study, is on my [portfolio](https://darshakalapati.com/#projects).
+### [The Pharma Generic House](https://github.com/Darshakalapati/The-Pharma-Generic-House)
 
----
+The website and admin panel of a working pharmacy in India. Customers search 4,000 medicines, book doctors and lab tests, and carry a loyalty card on their phone, in English or Telugu.
 
-### Toolkit
+`Next.js` `TypeScript` `Supabase` `PostgreSQL` `Vercel`
 
-- **Languages:** Python · SQL · TypeScript · JavaScript · Java · Shell
-- **Data & ML:** machine learning · statistical analysis · EDA · Power BI · Excel
-- **Backend & web:** Django · FastAPI · Spring Boot · Next.js · React
-- **Data stores & cloud:** PostgreSQL · Supabase · AWS · Docker · Vercel · Render
-- **AI:** generative AI · LLM applications · prompt engineering
-- **Enterprise:** Control-M · Linux · CI/CD · UiPath
+**[Visit the site](https://www.pharmagenerichouse.com)**
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/Darshakalapati/booklet-view"><img src="assets/booklet-daily-book.jpg" alt="A page turning in a Booklet View account book"></a>
+
+### [Booklet View](https://github.com/Darshakalapati/booklet-view)
+
+Account books for shopkeepers who still write by hand. Each opens as a 3D book with turning pages, works without internet, tracks customer credit and adds up the day.
+
+`Django` `React` `PostgreSQL` `Docker` `Render`
+
+**[Open the live app](https://booklet-view.onrender.com)**
+</td>
+</tr>
+</table>
+
+## Private work
+
+As co-founder of [MonkLearning](https://monklearning.com), an AI teacher for students preparing for India's JEE and NEET entrance exams:
+
+- **Question bank.** Past exam papers collected into one verified dataset with official answers, then analysed across years to show which topics matter most.
+- **Science films.** A pipeline that turns a script into a finished short film, with every frame drawn in code.
+
+## Tools
+
+- **Data and models:** Python, SQL, pandas, scikit-learn, statsmodels, Power BI, Excel
+- **Pipelines:** Shell, Linux, Control-M, source-to-target validation, Docker, CI/CD
+- **Applications:** FastAPI, Django, React, Next.js, TypeScript, Java, Spring Boot
+- **Databases and cloud:** PostgreSQL, MySQL, Supabase, AWS, Vercel, Render
